@@ -1,0 +1,23 @@
+{
+  "name": "document-search-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for local document search",
+  "main": "document-search-server.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx document-search-server.ts",
+    "build": "tsc",
+    "dev": "tsx watch document-search-server.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": ["mcp", "claude", "document", "search"],
+  "author": "Your Name",
+  "license": "MIT"
+}
